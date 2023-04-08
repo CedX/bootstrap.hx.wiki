@@ -15,5 +15,5 @@ For detailed instructions, see the [installation guide](Installation).
 - [Command line interface](Command-line-interface)
 
 ## See also
-- [API reference](https://cedx.github.io/bootstrap.hx)
+- [API reference](https://docs.belin.io/bootstrap.hx)
 - [Haxelib package](https://lib.haxe.org/p/bootstrap_bundle)
