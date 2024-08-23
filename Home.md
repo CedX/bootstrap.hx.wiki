@@ -13,7 +13,3 @@ For detailed instructions, see the [installation guide](Installation).
 ## Usage
 - [Application programming interface](Application-programming-interface)
 - [Command line interface](Command-line-interface)
-
-## See also
-- [API reference](https://docs.belin.io/bootstrap.hx)
-- [Haxelib package](https://lib.haxe.org/p/bootstrap_bundle)
