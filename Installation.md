@@ -3,7 +3,7 @@ Before installing **Bootstrap Bundle for Haxe**, you need to make sure you have 
 
 ```shell
 haxe --version
-# 4.2.5
+# 4.3.6
 ```
 
 ## Installing with a package manager
